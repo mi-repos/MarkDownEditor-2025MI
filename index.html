@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real-Time Markdown Editor</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <h1>📝 Markdown Editor v2025</h1>
+            <div class="controls">
+                <button id="toggleView" class="btn btn-secondary">Toggle View</button>
+                <button id="fullscreenBtn" class="btn btn-primary">Fullscreen</button>
+            </div>
+        </header>
+
+        <main class="editor-container">
+            <div class="editor-pane">
+                <div class="pane-header">
+                    <h2>Editor</h2>
+                    <span class="word-count">Words: <span id="wordCount">0</span></span>
+                </div>
+                <textarea id="markdownInput" placeholder="# Welcome to Markdown Editor
+
+Start typing your markdown here...
+
+## Features
+- **Real-time** preview
+- *Italic* and **bold** text
+- Code blocks: `console.log('Hello World!')`
+- Lists and more!"></textarea>
+            </div>
+
+            <div class="preview-pane">
+                <div class="pane-header">
+                    <h2>Preview</h2>
+                    <button id="copyHtml" class="btn btn-small">Copy HTML</button>
+                </div>
+                <div id="markdownPreview" class="preview-content"></div>
+            </div>
+        </main>
+
+        <footer class="app-footer">
+            <p>&copy; By Mohammed Issa - 2025</p>
+        </footer>
+    </div>
+
+    <script src="scripts/app.js"></script>
+</body>
+</html>

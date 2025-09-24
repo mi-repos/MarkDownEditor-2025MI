@@ -1,0 +1,17 @@
+{
+  "name": "real-time-markdown-editor",
+  "version": "1.0.0",
+  "description": "A real-time markdown editor with live preview",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server --port=3000 --open=/",
+    "dev": "live-server --port=3000 --open=/ --watch=styles,scripts",
+    "build": "echo 'No build process needed for vanilla JS'"
+  },
+  "keywords": ["markdown", "editor", "real-time", "preview"],
+  "author": "M ISSA",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
